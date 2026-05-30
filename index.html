@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Counter App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <p class="eyebrow">Simple JavaScript Demo</p>
+    <h1>Counter App</h1>
+    <p class="description">Click the buttons to increase, decrease, or reset the number.</p>
+
+    <section class="counter-card" aria-label="Counter controls">
+      <output id="count" class="count" aria-live="polite">0</output>
+      <div class="buttons">
+        <button id="decrease" type="button">Decrease</button>
+        <button id="reset" type="button">Reset</button>
+        <button id="increase" type="button">Increase</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
